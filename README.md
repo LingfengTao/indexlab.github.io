@@ -8,6 +8,7 @@ Static HTML served by GitHub Pages at https://www.lingfengtao.com.
 | Home (bio, news, background) | `index.html` |
 | Research | `research.html` |
 | Lab | `lab.html` |
+| Team | `team.html` |
 | Robots & Equipment | `robots.html` |
 | Publications | `publications.html` |
 | Teaching & Service | `teaching.html` |
