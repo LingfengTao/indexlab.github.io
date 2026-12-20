@@ -53,7 +53,7 @@ nav.main a:hover { color: var(--ink); text-decoration: none; }
 .hero { padding: 64px 0 48px; border-bottom: 1px solid var(--line); }
 .hero .wrap { display: grid; grid-template-columns: 200px 1fr; gap: 44px; align-items: start; }
 .portrait {
-  width: 200px; height: 240px; border-radius: 6px; object-fit: cover;
+  width: 200px; height: 200px; border-radius: 8px; object-fit: cover;
   background: linear-gradient(145deg, #e9edf3, #d7dde7);
   display: flex; align-items: center; justify-content: center;
   font-size: 56px; font-weight: 700; color: #9aa5b5;
@@ -146,7 +146,7 @@ footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
   nav.main { display: none; }
   .hero { padding: 40px 0 36px; }
   .hero .wrap { grid-template-columns: 1fr; gap: 24px; }
-  .portrait { width: 140px; height: 168px; font-size: 40px; }
+  .portrait { width: 140px; height: 140px; }
   .hero h1 { font-size: 32px; }
   .thrusts, .lab-grid, .two-col, .contact-grid { grid-template-columns: 1fr; }
   ul.news li { grid-template-columns: 1fr; gap: 0; }
