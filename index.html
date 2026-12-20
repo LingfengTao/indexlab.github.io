@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lingfeng Tao | InDex Lab, Kennesaw State University</title>
+<meta name="description" content="Lingfeng Tao, Assistant Professor of Robotics and Mechatronics Engineering at Kennesaw State University. Director of the Intelligent Dexterity (InDex) Lab: dexterous manipulation, tactile sensing, haptic telemanipulation, and human-robot collaboration.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231d2430'/><text x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='%23f2c14e' text-anchor='middle'>LT</text></svg>">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">Lingfeng Tao <span>·</span> InDex Lab</a>
+    <nav class="main">
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
+      <a href="#lab">Lab</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <!-- Replace the div below with: <img class="portrait" src="images/headshot.jpg" alt="Lingfeng Tao"> -->
+    <div class="portrait" aria-hidden="true">LT</div>
+    <div>
+      <h1>Lingfeng Tao</h1>
+      <p class="title">Assistant Professor, <strong>Robotics and Mechatronics Engineering</strong><br>
+        Director, Intelligent Dexterity (InDex) Lab · Kennesaw State University</p>
+      <p class="lead">I study learning-based robot control and embodied intelligence. My goal is robots that
+        manipulate objects with human-like dexterity on their own, and that work with human operators
+        naturally, intuitively, and safely. Our work spans the full stack, from tactile sensing hardware
+        to control policies and haptic human-robot interfaces.</p>
+      <p class="lead">I have secured over $1 million in research funding as PI or Co-PI from NSF, the NVIDIA
+        Academic Grant Program, and the KSU MOVE and PLOT Centers, and contributed to more than $3.8 million
+        in successful proposals. I lead the Robotics in Mobility research track of the KSU MOVE Center.</p>
+      <div class="links">
+        <a class="primary" href="mailto:ltao2@kennesaw.edu">ltao2@kennesaw.edu</a>
+        <!-- <a href="cv.pdf">CV</a> -->
+        <!-- <a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a> -->
+        <a href="https://github.com/LingfengTao">GitHub</a>
+        <a href="https://facultyweb.kennesaw.edu/ltao2/">KSU Faculty Page</a>
+        <a href="#join">Prospective Students</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= NEWS ================= -->
+<section id="news">
+  <div class="wrap">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>12/2026</time><div>One paper accepted to <b>AAAI 2027</b>.</div></li>
+      <li><time>06/2026</time><div>Papers accepted to <b>IROS 2026</b>, including <i>DexTact: A Visuo-Tactile Foundation Model
+        for Dexterous Hand Grasping</i> and <i>LiE-CBF: Lie Group Energy-Augmented Control Barrier Functions for
+        Redundant Manipulators on SE(3)</i>.</div></li>
+      <li><time>02/2026</time><div><i>Bi-Hap: a Bi-directional Learning-Based Control and Momentum-based Haptic Feedback
+        System for Dexterous In-hand Telemanipulation</i> accepted to <b>ICRA 2026</b>.</div></li>
+      <li><time>01/2026</time><div><span class="tag">Media</span>KSU News:
+        <a href="https://www.kennesaw.edu/news/stories/2026/researcher-seeks-help-robots-more-human.php">Researcher seeks to help robots have a more human touch</a>.</div></li>
+      <li><time>01/2026</time><div><span class="tag">Award</span>Our NSF grant <i>Dexterous In-Hand Telemanipulation with
+        End-Effector-Based Control and Safety-Aware Perception Feedback for Human-Robot Collaborative Tasks</i> has been
+        transferred to KSU, in collaboration with Dr. Zhengxiong Li (CU Denver).</div></li>
+      <li><time>09/2025</time><div><span class="tag">Award</span>NVIDIA Academic Grant Program: <i>Risk-Aware HRI via
+        Multi-Modal Simulation and Physics-Informed VLA Model</i> (PI).</div></li>
+      <li><time>08/2025</time><div>Joined the Department of Robotics and Mechatronics Engineering at Kennesaw State University.</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= RESEARCH ================= -->
+<section id="research" class="alt">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="thrusts">
+      <div class="thrust">
+        <div class="num">THRUST 1</div>
+        <h3>Dexterous Telemanipulation and Bidirectional Haptics</h3>
+        <p>Glove-free, end-effector-oriented control that decouples the operator's command from the robot's
+          embodiment, so people can drive high-DoF robot hands without wearable trackers. Includes the Bi-Hap
+          momentum-based haptic feedback system and diffusion-based anomaly recovery for vision-based tracking.</p>
+      </div>
+      <div class="thrust">
+        <div class="num">THRUST 2</div>
+        <h3>Multi-Modal Tactile Sensing and Perception</h3>
+        <p>Low-cost tactile hardware and perception models. Our open-source Bio-Skin sensor measures normal force,
+          shear, and temperature with active thermoregulation, and feeds visuo-tactile models for grasping.</p>
+      </div>
+      <div class="thrust">
+        <div class="num">THRUST 3</div>
+        <h3>Learning-Based Dexterous Manipulation and Sim-to-Real</h3>
+        <p>Reinforcement and imitation learning for autonomous in-hand manipulation: adaptive curricula,
+          multi-agent finger cooperation, diffusion policies, and methods that narrow the simulation-to-reality gap.</p>
+      </div>
+      <div class="thrust">
+        <div class="num">THRUST 4</div>
+        <h3>Safe and Secure Human-Robot Systems</h3>
+        <p>Human-robot cooperation under partially specified goals, risk-aware interaction, safety guarantees for
+          redundant manipulators, and the security and privacy of robotic sensing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LAB ================= -->
+<section id="lab">
+  <div class="wrap">
+    <h2>InDex Lab</h2>
+    <div class="lab-grid">
+      <div>
+        <h3>Intelligent Dexterity Laboratory</h3>
+        <p>The InDex Lab in the Department of Robotics and Mechatronics Engineering at Kennesaw State University builds
+          robots that are capable learners: able to act autonomously and to cooperate naturally with human operators.
+          We design our own sensors and interfaces, train policies in simulation and on real hardware, and test them
+          on multi-fingered hands, arms, and humanoids.</p>
+        <p>Open-source: <a href="https://github.com/WilliamAlexanda/Open_Bio-Skin">Open Bio-Skin</a> ·
+          <a href="https://github.com/Intelligent-Robotics-and-Systems-Lab/Real-time-Dexterous-Telemanipulation-with-an-End-Effect-Oriented-Learning-based-Approach">End-effector-oriented telemanipulation</a></p>
+        <div class="callout" id="join">
+          <p><b>Join us.</b> I am looking for motivated Ph.D., M.S., and undergraduate students interested in robot
+            learning, dexterous manipulation, tactile sensing, or human-robot interaction. Please email me your CV,
+            transcripts, and a short note on the research you want to do.</p>
+        </div>
+      </div>
+      <ul class="facts">
+        <li><b>Robot hands</b>LEAP Hands, Allegro Hands</li>
+        <li><b>Arms and humanoids</b>Unitree H2 humanoids, UFactory xArm6, Elfin E05</li>
+        <li><b>Sensing</b>Bio-Skin tactile sensors, vision-based hand tracking, haptic feedback devices</li>
+        <li><b>Compute</b>Multi-GPU server supported by the NVIDIA Academic Grant Program</li>
+        <li><b>Sponsors</b>NSF, NVIDIA, KSU MOVE Center, KSU PLOT Center</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PUBLICATIONS ================= -->
+<section id="publications" class="alt">
+  <div class="wrap">
+    <h2>Publications</h2>
+
+    <div class="pub-group">
+      <h3>Journal Articles</h3>
+      <ol class="pubs">
+        <li><span class="pt">Risk-Prioritized Experience Replay for Stable In-Hand Manipulation</span>
+          <span class="pa">Y. Jung, <span class="me">L. Tao</span>, M. Bowman, J. Zhang, X. Zhang.</span>
+          <span class="pv">Sensors</span>, 26(12), 3633, 2026. <a class="pl" href="https://doi.org/10.3390/s26123633">DOI</a></li>
+        <li><span class="pt">Stable In-Hand Manipulation With Finger-Specific Multi-Agent Shadow Critic Consensus and Information Sharing</span>
+          <span class="pa"><span class="me">L. Tao</span>, J. Zhang, X. Zhang.</span>
+          <span class="pv">IEEE Robotics and Automation Letters</span>, 10(3), 2025. <a class="pl" href="https://doi.org/10.1109/LRA.2025.3530323">DOI</a></li>
+        <li><span class="pt">Multi-Phase Multi-Objective Dexterous Manipulation with Adaptive Hierarchical Curriculum</span>
+          <span class="pa"><span class="me">L. Tao</span>, J. Zhang, X. Zhang.</span>
+          <span class="pv">Journal of Intelligent &amp; Robotic Systems</span>, 106(1), 2022. <a class="pl" href="https://doi.org/10.1007/s10846-022-01680-7">DOI</a></li>
+        <li><span class="pt">Learn and Transfer Knowledge of Preferred Assistance Strategies in Semi-Autonomous Telemanipulation</span>
+          <span class="pa"><span class="me">L. Tao</span>, M. Bowman, X. Zhou, J. Zhang, X. Zhang.</span>
+          <span class="pv">Journal of Intelligent &amp; Robotic Systems</span>, 104(3), 2022. <a class="pl" href="https://doi.org/10.1007/s10846-022-01596-2">DOI</a></li>
+        <li><span class="pt">Forming Real-World Human-Robot Cooperation for Tasks With General Goal</span>
+          <span class="pa"><span class="me">L. Tao</span>, M. Bowman, J. Zhang, X. Zhang.</span>
+          <span class="pv">IEEE Robotics and Automation Letters</span>, 7(2), 2022. <a class="pl" href="https://doi.org/10.1109/LRA.2021.3133588">DOI</a></li>
+      </ol>
+    </div>
+
+    <div class="pub-group">
+      <h3>Conference Papers</h3>
+      <ol class="pubs">
+        <li><span class="pt">DexTact: A Visuo-Tactile Foundation Model for Dexterous Hand Grasping</span>
+          <span class="pa">X. Fang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">IROS</span>, 2026. <a class="pl" href="https://doi.org/10.1109/IROS61738.2026.11776848">DOI</a></li>
+        <li><span class="pt">Data-Driven Optimization of Tactile Sensor Configurations for Dexterous Manipulation</span>
+          <span class="pa">H. Guo, H. Wang, Z. Li, <span class="me">L. Tao</span>.</span>
+          <span class="pv">IROS</span>, 2026. <a class="pl" href="https://doi.org/10.1109/IROS61738.2026.11776141">DOI</a></li>
+        <li><span class="pt">LiE-CBF: Lie Group Energy-Augmented Control Barrier Functions for Redundant Manipulators on SE(3)</span>
+          <span class="pa">Z. Li, X. Fang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">IROS</span>, 2026. <a class="pl" href="https://doi.org/10.1109/IROS61738.2026.11776978">DOI</a></li>
+        <li><span class="pt">ExplicitDP: Generalized Multi-Task Manipulation with Explicit Diffusion Policies via Phase-Aware Task Understanding</span>
+          <span class="pa">X. Fang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">IROS</span>, 2026. <a class="pl" href="https://doi.org/10.1109/IROS61738.2026.11776469">DOI</a></li>
+        <li><span class="pt">Orthogonal Composite Tokens: Geometric Noise Isolation for Robust Multimodal Robot Manipulation</span>
+          <span class="pa">K. Qian, X. Fang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">IROS</span>, 2026. <a class="pl" href="https://doi.org/10.1109/IROS61738.2026.11777221">DOI</a></li>
+        <li><span class="pt">Operator Anonymity via Bounded Metric Privacy for Learning-Based Dexterous Telemanipulation</span>
+          <span class="pa">X. Liu, Y. Hu, H. Wang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">IROS</span>, 2026. <a class="pl" href="https://doi.org/10.1109/IROS61738.2026.11776373">DOI</a></li>
+        <!-- TODO: confirm exact title -->
+        <li><span class="pt">Contact-Centric Forward Dynamics with Mode-Gated Tactile Graphs</span>
+          <span class="pa">J. Song, X. Fang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">IROS</span>, 2026.</li>
+        <li><span class="pt">Bi-Hap: a Bi-directional Learning-Based Control and Momentum-based Haptic Feedback System for Dexterous In-hand Telemanipulation</span>
+          <span class="pa">H. Wang, H. Guo, Z. Li, <span class="me">L. Tao</span>.</span>
+          <span class="pv">ICRA</span>, 2026. <a class="pl" href="https://doi.org/10.1109/ICRA57385.2026.11697388">DOI</a></li>
+        <li><span class="pt">New Programs in Mechatronics and Robotics: Curriculum Development, Status, and Direction for Engineering Technology</span>
+          <span class="pa">C. Yang, <span class="me">L. Tao</span>, A. Sahoo.</span>
+          <span class="pv">ASEE CIEC</span>, 2026. <a class="pl" href="https://doi.org/10.18260/1-2-1125-57860">DOI</a></li>
+        <li><span class="pt">Bio-Skin: A Cost-Effective Thermostatic Tactile Sensor with Multi-Modal Force and Temperature Detection</span>
+          <span class="pa">H. Guo, H. Wang, Z. Li, <span class="me">L. Tao</span>.</span>
+          <span class="pv">IROS</span>, 2025. <a class="pl" href="https://doi.org/10.1109/IROS60139.2025.11246501">DOI</a>
+          <a class="pl" href="https://github.com/WilliamAlexanda/Open_Bio-Skin">Code</a></li>
+        <li><span class="pt">Adaptive Anomaly Recovery for Telemanipulation: A Diffusion Model Approach to Vision-Based Tracking</span>
+          <span class="pa">H. Wang, H. Guo, Z. Li, <span class="me">L. Tao</span>.</span>
+          <span class="pv">IROS</span>, 2025. <a class="pl" href="https://doi.org/10.1109/IROS60139.2025.11247365">DOI</a></li>
+        <li><span class="pt">VRobotix: A Scalable and Cost-Effective Virtual-Reality-Based Robotic Manipulation Dataset Generation Framework</span>
+          <span class="pa">X. Fang, Z. Li, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">IROS</span>, 2025. <a class="pl" href="https://doi.org/10.1109/IROS60139.2025.11247610">DOI</a></li>
+        <li><span class="pt">DexPour: Effective and Efficient High-DoF Robotic Hand Liquid Pouring via Hierarchical Reward with Approximated Proxy Abstraction</span>
+          <span class="pa">X. Fang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">IROS</span>, 2025. <a class="pl" href="https://doi.org/10.1109/IROS60139.2025.11247170">DOI</a></li>
+        <li><span class="pt">PlasTrack: Path-Independent Plasma-Induced Attacks on mmWave Sensing Tracking</span>
+          <span class="pa">Z. Li, <span class="me">L. Tao</span>, Y. Hu, Z. Li.</span>
+          <span class="pv">IEEE CNS</span>, 2025. <a class="pl" href="https://doi.org/10.1109/CNS66487.2025.11194170">DOI</a></li>
+        <li><span class="pt">mmVanish: Extending the Vanish Attack for Multi-Radar Exploitation of mmWave Sensing with Meta-material Tags</span>
+          <span class="pa">X. Fang, H. Xu, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">Workshop on Security and Privacy of Sensing Systems (SenSys-S&amp;P)</span>, 2025.
+          <span class="badge">Best Paper Award</span> <a class="pl" href="https://doi.org/10.1145/3722566.3727629">DOI</a></li>
+        <li><span class="pt">Real-time Dexterous Telemanipulation with an End-Effect-Oriented Learning-based Approach</span>
+          <span class="pa">H. Wang, H. Bai, X. Zhang, Y. Jung, M. Bowman, <span class="me">L. Tao</span>.</span>
+          <span class="pv">IROS</span>, 2024. <a class="pl" href="https://doi.org/10.1109/IROS58592.2024.10801694">DOI</a>
+          <a class="pl" href="https://github.com/Intelligent-Robotics-and-Systems-Lab/Real-time-Dexterous-Telemanipulation-with-an-End-Effect-Oriented-Learning-based-Approach">Code</a></li>
+        <li><span class="pt">Curriculum-based Sensing Reduction in Simulation to Real-World Transfer for In-hand Manipulation</span>
+          <span class="pa"><span class="me">L. Tao</span>, J. Zhang, Q. Zheng, X. Zhang.</span>
+          <span class="pv">ICRA</span>, 2024. <a class="pl" href="https://doi.org/10.1109/ICRA57147.2024.10610328">DOI</a></li>
+        <li><span class="pt">A Multi-Agent Approach for Adaptive Finger Cooperation in Learning-based In-Hand Manipulation</span>
+          <span class="pa"><span class="me">L. Tao</span>, J. Zhang, M. Bowman, X. Zhang.</span>
+          <span class="pv">ICRA</span>, 2023. <a class="pl" href="https://doi.org/10.1109/ICRA48891.2023.10160909">DOI</a></li>
+        <li><span class="pt">Learn Task First or Learn Human Partner First: A Hierarchical Task Decomposition Method for Human-Robot Cooperation</span>
+          <span class="pa"><span class="me">L. Tao</span>, M. Bowman, J. Zhang, X. Zhang.</span>
+          <span class="pv">IEEE SMC</span>, 2021. <a class="pl" href="https://doi.org/10.1109/SMC52423.2021.9659041">DOI</a></li>
+        <li><span class="pt">Robust Motion Mapping Between Human and Humanoids Using CycleAutoencoder</span>
+          <span class="pa">M. Stanley, <span class="me">L. Tao</span>, X. Zhang.</span>
+          <span class="pv">IEEE ROBIO</span>, 2021. <a class="pl" href="https://doi.org/10.1109/ROBIO54168.2021.9739345">DOI</a></li>
+      </ol>
+    </div>
+
+    <div class="pub-group">
+      <h3>Preprints</h3>
+      <ol class="pubs">
+        <li><span class="pt">Digital Hieroglyphs: Orthogonal Composite Tokens for Vision-Language-Action Models</span>
+          <span class="pa">X. Fang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">TechRxiv</span>, 2026. <a class="pl" href="https://doi.org/10.36227/techrxiv.177041993.34852680/v1">DOI</a></li>
+        <li><span class="pt">Multi-Scaling Laws for Embodied Intelligence: A Conjecture on Nested Power-Law Relationships in Dexterous Manipulation</span>
+          <span class="pa">X. Fang, <span class="me">L. Tao</span>, Z. Li.</span>
+          <span class="pv">TechRxiv</span>, 2026. <a class="pl" href="https://doi.org/10.36227/techrxiv.176857966.68601161/v1">DOI</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEACHING ================= -->
+<section id="teaching">
+  <div class="wrap">
+    <h2>Teaching &amp; Service</h2>
+    <div class="two-col">
+      <div>
+        <h3>Courses at Kennesaw State</h3>
+        <ul class="plain">
+          <li>MTRE 4820/4820L · Machine Learning for Robot Perception (and Lab) <span class="when">Fall 2025, Fall 2026</span></li>
+          <li>MTRE 6400 · Mobile Robots <span class="when">Spring 2026</span></li>
+          <li>MTRE 8400 · Advanced Topics in Mobile Robots <span class="when">Spring 2026</span></li>
+          <li>MTRE 4710 · Instruments and Controls <span class="when">Spring 2026</span></li>
+          <li>MTRE 1001L · Introduction to Mechatronics Engineering Lab <span class="when">Fall 2025</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Service</h3>
+        <ul class="plain">
+          <li>Associate Editor, IEEE ICRA 2027</li>
+          <li>Research Track Lead, Robotics in Mobility, KSU MOVE Center</li>
+          <li>Faculty Advisor, CMART team, KSU Vertically Integrated Projects</li>
+          <li>SPCEET Research Committee, Kennesaw State University</li>
+          <li>Reviewer, RSS 2027</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="alt">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div><b>Email</b><a href="mailto:ltao2@kennesaw.edu">ltao2@kennesaw.edu</a></div>
+      <div><b>Phone</b>470-578-7234</div>
+      <div><b>Address</b>Department of Robotics and Mechatronics Engineering<br>Kennesaw State University, Marietta,&nbsp;GA</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Lingfeng Tao · Intelligent Dexterity (InDex) Lab, Kennesaw State University</div>
+</footer>
+
+</body>
+</html>
