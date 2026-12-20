@@ -110,6 +110,10 @@ ul.news time { color: var(--muted); font-variant-numeric: tabular-nums; font-siz
 }
 .callout p { margin: 0; }
 
+.lab-photo { margin: 36px 0 0; }
+.lab-photo img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.lab-photo figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
 /* Publications */
 .pub-group { margin-bottom: 34px; }
 .pub-group:last-child { margin-bottom: 0; }
