@@ -59,6 +59,8 @@ nav.main a:hover { color: var(--ink); text-decoration: none; }
   font-size: 56px; font-weight: 700; color: #9aa5b5;
 }
 .hero h1 { font-size: 40px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -.02em; }
+.hero h1 .zh { font-weight: 500; color: var(--muted); font-size: .62em; margin-left: 10px; letter-spacing: 0; }
+.hero .pron { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
 .hero .title { color: var(--muted); margin: 0 0 18px; font-size: 17px; }
 .hero .title strong { color: var(--ink); font-weight: 600; }
 .hero p.lead { margin: 0 0 20px; }
