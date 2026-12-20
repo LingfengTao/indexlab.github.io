@@ -46,9 +46,10 @@ header.site .wrap {
 }
 .brand { font-weight: 700; color: var(--ink); letter-spacing: -.01em; white-space: nowrap; }
 .brand span { color: var(--accent); }
-nav.main { display: flex; gap: 22px; font-size: 15px; overflow-x: auto; }
+nav.main { display: flex; gap: 18px; font-size: 15px; overflow-x: auto; }
 nav.main a { color: var(--muted); white-space: nowrap; }
 nav.main a:hover { color: var(--ink); text-decoration: none; }
+nav.main a.nav-cta { color: var(--accent-ink); font-weight: 600; }
 
 /* ---------- Hero ---------- */
 .hero { padding: 64px 0 48px; border-bottom: 1px solid var(--line); }
@@ -127,6 +128,23 @@ ul.news time { color: var(--muted); font-variant-numeric: tabular-nums; font-siz
 .robot h4 .qty { font-weight: 600; color: var(--accent-ink); font-size: 14px; margin-left: 4px; }
 .robot p { margin: -8px 16px 14px; font-size: 14px; line-height: 1.5; color: var(--muted); }
 
+/* Open positions page */
+.pos-hero { padding: 48px 0 44px; border-bottom: 1px solid var(--line); }
+.ksu-banner { width: 240px; height: auto; display: block; margin: 0 0 28px; }
+.eyebrow { font-size: 13px; text-transform: uppercase; letter-spacing: .14em; color: var(--accent-ink); font-weight: 700; margin: 0 0 10px; }
+.pos-hero h1 { font-size: 38px; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 16px; max-width: 760px; }
+.pos-hero .lead { max-width: 760px; margin: 0 0 22px; }
+p.note { font-size: 16px; color: #3b4453; margin: 0 0 8px; }
+.callout.apply { margin-top: 32px; }
+.feature { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; margin-bottom: 48px; }
+.feature:last-child { margin-bottom: 0; }
+.feature p { font-size: 16px; }
+.feature-img { width: 100%; height: auto; border-radius: 8px; display: block; }
+.lab-gallery.small { grid-template-columns: 1fr 1fr; gap: 10px; }
+.pi { display: grid; grid-template-columns: 120px 1fr; gap: 24px; align-items: start; }
+.pi img { width: 120px; height: 120px; border-radius: 8px; object-fit: cover; }
+.pi p { margin: 0; }
+
 /* Publications */
 .pub-group { margin-bottom: 34px; }
 .pub-group:last-child { margin-bottom: 0; }
@@ -171,6 +189,11 @@ footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
   ul.news li { grid-template-columns: 1fr; gap: 0; }
   .lab-gallery { grid-template-columns: 1fr 1fr; gap: 8px; }
   .robot-grid { gap: 10px; }
+  .feature { grid-template-columns: 1fr; gap: 20px; }
+  .pos-hero h1 { font-size: 30px; }
+  .ksu-banner { width: 200px; }
+  .pi { grid-template-columns: 80px 1fr; gap: 16px; }
+  .pi img { width: 80px; height: 80px; }
   .robot h4 { margin: 8px 10px 10px; font-size: 13px; }
   .robot p { margin: -4px 10px 10px; font-size: 12px; }
   section { padding: 44px 0; }
