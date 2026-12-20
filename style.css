@@ -27,6 +27,7 @@ body {
 p, li { text-wrap: pretty; }
 h1, h2, h3 { text-wrap: balance; }
 
+img { max-width: 100%; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
@@ -111,7 +112,8 @@ ul.news time { color: var(--muted); font-variant-numeric: tabular-nums; font-siz
 .callout p { margin: 0; }
 
 .lab-photo { margin: 36px 0 0; }
-.lab-photo img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.lab-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.lab-gallery img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 6px; }
 .lab-photo figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
 
 /* Publications */
@@ -156,5 +158,6 @@ footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
   .hero h1 { font-size: 32px; }
   .thrusts, .lab-grid, .two-col, .contact-grid { grid-template-columns: 1fr; }
   ul.news li { grid-template-columns: 1fr; gap: 0; }
+  .lab-gallery { grid-template-columns: 1fr 1fr; gap: 8px; }
   section { padding: 44px 0; }
 }
