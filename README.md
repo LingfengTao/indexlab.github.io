@@ -3,6 +3,16 @@
 Personal and lab website of Lingfeng Tao (InDex Lab, Kennesaw State University).
 Static HTML served by GitHub Pages at https://www.lingfengtao.com.
 
-- Edit content in `index.html`; styles in `style.css`.
-- Put a headshot at `images/headshot.jpg` and replace the `.portrait` placeholder.
-- Add `cv.pdf` and uncomment the CV link in the header.
+| Page | File |
+|---|---|
+| Home (bio, news, background) | `index.html` |
+| Research | `research.html` |
+| Lab | `lab.html` |
+| Robots & Equipment | `robots.html` |
+| Publications | `publications.html` |
+| Teaching & Service | `teaching.html` |
+| Contact | `contact.html` |
+| Open Positions | `positions.html` |
+
+All pages share `style.css` and the same header menu. When you add a menu item, update the `<header>` block in every page.
+After changing `style.css`, bump the `?v=` number in each page's stylesheet link so browsers reload it.
