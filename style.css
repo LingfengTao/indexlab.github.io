@@ -7,7 +7,7 @@
   --accent: #b8860b;      /* KSU gold, darkened for contrast */
   --accent-ink: #8a6408;
   --link: #1f5fa8;
-  --max: 980px;
+  --max: 1080px;
 }
 
 * { box-sizing: border-box; }
@@ -47,8 +47,10 @@ header.site .wrap {
   display: flex; align-items: center; justify-content: space-between;
   height: 60px; gap: 16px;
 }
-.brand { font-weight: 700; color: var(--ink); letter-spacing: -.01em; white-space: nowrap; }
-.brand span { color: var(--accent); }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); letter-spacing: -.01em; white-space: nowrap; }
+.brand-text span { color: var(--accent); }
+.brand:hover { text-decoration: none; }
+.brand-logo { width: 32px; height: 32px; display: block; }
 nav.main { display: flex; gap: 18px; font-size: 15px; overflow-x: auto; }
 nav.main a { color: var(--muted); white-space: nowrap; }
 nav.main a:hover { color: var(--ink); text-decoration: none; }
