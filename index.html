@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lingfeng Tao | InDex Lab, Kennesaw State University</title>
 <meta name="description" content="Lingfeng Tao, Assistant Professor of Robotics and Mechatronics Engineering at Kennesaw State University. Director of the Intelligent Dexterity (InDex) Lab: dexterous manipulation, tactile sensing, haptic telemanipulation, and human-robot collaboration.">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=16">
 <link rel="icon" type="image/png" href="favicon.png">
 </head>
 <body>
@@ -91,28 +91,51 @@
   </div>
 </section>
 
-<section id="background" class="alt">
+<!-- ================= DEMOS ================= -->
+<section id="demos" class="alt">
   <div class="wrap">
-    <h2>Background</h2>
-    <div class="two-col">
-      <div>
-        <h3>Appointments</h3>
-        <ul class="plain">
-          <li>Assistant Professor (Tenure-Track), Robotics and Mechatronics Engineering, Kennesaw State University <span class="when">2025 – present</span></li>
-          <li>Assistant Professor (Tenure-Track), Mechatronics and Robotics, Oklahoma State University <span class="when">2023 – 2025</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Education</h3>
-        <ul class="plain">
-          <li>Ph.D., Mechanical Engineering, Colorado School of Mines <span class="when">2023</span></li>
-          <li>M.S., Mechanical Engineering, University of Pittsburgh <span class="when">2019</span></li>
-          <li>B.S., Mechanical Engineering and Aerospace Engineering, University at Buffalo, SUNY <span class="when">2017</span></li>
-        </ul>
-      </div>
+    <h2>Demos</h2>
+    <div class="demo-grid">
+      <figure class="demo">
+        <video muted loop playsinline preload="none" poster="videos/long-horizon-telemanipulation.jpg" aria-label="Long-Horizon Telemanipulation demo video">
+          <source src="videos/long-horizon-telemanipulation.mp4" type="video/mp4">
+        </video>
+        <figcaption>Long-Horizon Telemanipulation</figcaption>
+      </figure>
+      <figure class="demo">
+        <video muted loop playsinline preload="none" poster="videos/tactile-sensors.jpg" aria-label="Tactile Sensors demo video">
+          <source src="videos/tactile-sensors.mp4" type="video/mp4">
+        </video>
+        <figcaption>Tactile Sensors</figcaption>
+      </figure>
+      <figure class="demo">
+        <video muted loop playsinline preload="none" poster="videos/human-robot-cooperation.jpg" aria-label="Human-Robot Cooperation demo video">
+          <source src="videos/human-robot-cooperation.mp4" type="video/mp4">
+        </video>
+        <figcaption>Human-Robot Cooperation</figcaption>
+      </figure>
+      <figure class="demo">
+        <video muted loop playsinline preload="none" poster="videos/telemanipulation.jpg" aria-label="Telemanipulation demo video">
+          <source src="videos/telemanipulation.mp4" type="video/mp4">
+        </video>
+        <figcaption>Telemanipulation</figcaption>
+      </figure>
+      <figure class="demo">
+        <video muted loop playsinline preload="none" poster="videos/learning-based-robot-control.jpg" aria-label="Learning-Based Robot Control demo video">
+          <source src="videos/learning-based-robot-control.mp4" type="video/mp4">
+        </video>
+        <figcaption>Learning-Based Robot Control</figcaption>
+      </figure>
+      <figure class="demo">
+        <video muted loop playsinline preload="none" poster="videos/in-hand-manipulation.jpg" aria-label="In-Hand Manipulation demo video">
+          <source src="videos/in-hand-manipulation.mp4" type="video/mp4">
+        </video>
+        <figcaption>In-Hand Manipulation</figcaption>
+      </figure>
     </div>
   </div>
 </section>
+
 
 </main>
 
@@ -120,5 +143,19 @@
   <div class="wrap">© 2026 Lingfeng Tao · Intelligent Dexterity (InDex) Lab, Kennesaw State University</div>
 </footer>
 
+<script>
+// Play each demo only while it is on screen; pause when scrolled away.
+(function () {
+  var vids = document.querySelectorAll('.demo video');
+  if (!('IntersectionObserver' in window)) { vids.forEach(function (v) { v.preload = 'auto'; v.play(); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { var p = e.target.play(); if (p) p.catch(function () {}); }
+      else { e.target.pause(); }
+    });
+  }, { threshold: 0.35 });
+  vids.forEach(function (v) { io.observe(v); });
+})();
+</script>
 </body>
 </html>

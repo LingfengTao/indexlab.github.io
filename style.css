@@ -117,6 +117,17 @@ ul.news time { color: var(--muted); font-variant-numeric: tabular-nums; font-siz
 .tag-media  { background: #e4f4ea; color: #1e7a45; }
 .tag-career { background: #efe7fa; color: #6b3fa0; }
 
+/* Demos */
+.demo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.demo { position: relative; margin: 0; border-radius: 10px; overflow: hidden; background: #111; aspect-ratio: 16 / 9; }
+.demo video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.demo figcaption {
+  position: absolute; inset: auto 0 0 0; padding: 40px 18px 14px;
+  background: linear-gradient(to top, rgba(0,0,0,.7), rgba(0,0,0,0));
+  color: #fff; font-weight: 700; font-size: 19px; letter-spacing: -.01em; text-shadow: 0 1px 3px rgba(0,0,0,.5);
+  pointer-events: none;
+}
+
 /* Research thrusts */
 .thrusts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .thrust { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 22px 24px; }
@@ -252,6 +263,8 @@ footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
   .lab-gallery { grid-template-columns: 1fr 1fr; gap: 8px; }
   .robot-grid { gap: 10px; }
   .team-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .demo-grid { grid-template-columns: 1fr; gap: 14px; }
+  .demo figcaption { font-size: 16px; padding: 30px 14px 10px; }
   .sponsor-logos { grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .sponsor-logos img { width: 100%; height: auto; aspect-ratio: 3 / 2; }
   .contact-card { grid-template-columns: 1fr; gap: 24px; padding: 24px; }
