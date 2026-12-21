@@ -177,7 +177,8 @@ p.note { font-size: 16px; color: #3b4453; margin: 0 0 8px; }
 .pub-group { margin-bottom: 34px; }
 .pub-group:last-child { margin-bottom: 0; }
 .pub-group h3 { font-size: 16px; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
-ol.pubs { margin: 0; padding-left: 0; list-style: none; counter-reset: pub; }
+ol.pubs { margin: 0; padding-left: 0; list-style: none; }
+#publications { counter-reset: pub; }
 ol.pubs li { position: relative; padding: 10px 0 10px 40px; border-top: 1px solid var(--line); font-size: 16px; }
 ol.pubs li:first-child { border-top: 0; }
 ol.pubs li::before {
