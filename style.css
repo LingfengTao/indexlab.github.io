@@ -110,6 +110,10 @@ ul.news time { color: var(--muted); font-variant-numeric: tabular-nums; font-siz
   padding: 1px 8px; border-radius: 4px; margin-right: 6px; vertical-align: 2px;
   background: #fff4d6; color: var(--accent-ink);
 }
+.tag-paper  { background: #e3edfb; color: #1f5fa8; }
+.tag-award  { background: #fff1cc; color: #8a6408; }
+.tag-media  { background: #e4f4ea; color: #1e7a45; }
+.tag-career { background: #efe7fa; color: #6b3fa0; }
 
 /* Research thrusts */
 .thrusts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
