@@ -17,3 +17,5 @@ Static HTML served by GitHub Pages at https://www.lingfengtao.com.
 
 All pages share `style.css` and the same header menu. When you add a menu item, update the `<header>` block in every page.
 After changing `style.css`, bump the `?v=` number in each page's stylesheet link so browsers reload it.
+
+Light/dark mode: `theme.js` (loaded in each page head) plus the `[data-theme="dark"]` rules in `style.css`.
