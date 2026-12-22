@@ -183,6 +183,17 @@ ul.news time { color: var(--muted); font-variant-numeric: tabular-nums; font-siz
 .thrust .num { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: .08em; }
 .thrust p { margin: 6px 0 0; color: var(--text2); font-size: 16px; }
 
+.thrusts.stacked { grid-template-columns: 1fr; gap: 24px; }
+.thrusts.stacked .thrust { padding: 26px 30px; }
+.thrusts.stacked .thrust > p { max-width: 820px; }
+.rp-head { margin: 20px 0 6px; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+ul.rp { list-style: none; margin: 0; padding: 0; }
+ul.rp li { padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
+ul.rp li:first-child { border-top: 0; }
+.rp-title { color: var(--ink); }
+.rp-venue { color: var(--muted); font-style: italic; white-space: nowrap; margin-left: 4px; }
+.rp-links a { font-size: 13px; margin-left: 6px; white-space: nowrap; }
+
 /* Lab */
 .lab-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; }
 .facts { list-style: none; padding: 0; margin: 0; font-size: 16px; }
