@@ -13,6 +13,9 @@
   --header-bg: rgba(255,255,255,.94);
   --callout-bg: #fffaf0;
   --num: #a0a8b5;
+  --grid: rgba(29,36,48,.045);
+  --glow-a: rgba(242,193,78,.16);
+  --glow-b: rgba(31,95,168,.10);
 }
 
 /* ---------- Dark theme ---------- */
@@ -30,6 +33,9 @@
   --header-bg: rgba(18,22,29,.92);
   --callout-bg: #2a2416;
   --num: #6b7586;
+  --grid: rgba(230,233,239,.05);
+  --glow-a: rgba(226,177,60,.12);
+  --glow-b: rgba(80,140,220,.14);
   color-scheme: dark;
 }
 :root[data-theme="dark"] .links a.primary { background: #e6e9ef; color: #12161d; border-color: #e6e9ef; }
@@ -68,11 +74,32 @@ body {
   font-size: 17px;
   line-height: 1.65;
   color: var(--ink);
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: -1px -1px;
   -webkit-font-smoothing: antialiased;
   min-height: 100vh; display: flex; flex-direction: column;
+  position: relative;
 }
-main { flex: 1; }
+main { flex: 1; position: relative; z-index: 1; }
+footer, header.site { position: relative; z-index: 2; }
+header.site { position: sticky; }
+/* soft drifting glow behind the top of every page */
+body::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 760px; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(520px 320px at 18% 120px, var(--glow-a), transparent 70%),
+    radial-gradient(620px 360px at 82% 60px, var(--glow-b), transparent 70%);
+  animation: glow-drift 22s ease-in-out infinite alternate;
+}
+@keyframes glow-drift {
+  from { transform: translate3d(0,0,0); }
+  to   { transform: translate3d(40px,30px,0); }
+}
+@media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
 footer { border-top: 1px solid var(--line); }
 
 p, li { text-wrap: pretty; }
@@ -115,7 +142,11 @@ section.page-body { border-bottom: 0; padding-top: 28px; }
 p.intro { margin: 0 0 24px; color: var(--muted); font-size: 16px; }
 
 /* ---------- Hero ---------- */
-.hero { padding: 64px 0 48px; border-bottom: 1px solid var(--line); }
+.hero { padding: 64px 0 48px; border-bottom: 1px solid var(--line); position: relative; overflow: hidden; }
+.hero > .wrap { position: relative; z-index: 1; }
+.hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+          mask-image: linear-gradient(to bottom, #000 70%, transparent); }
 .hero .wrap { display: grid; grid-template-columns: 200px 1fr; gap: 44px; align-items: start; }
 .portrait {
   width: 200px; height: 200px; border-radius: 8px; object-fit: cover;
